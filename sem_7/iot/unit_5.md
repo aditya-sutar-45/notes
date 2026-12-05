@@ -16,6 +16,12 @@
 
 **Quick memory cue:** object = flexible internet-accessed items; file = familiar shared folders; block = disk-like storage for performance.
 
+```text
+OBJECT:  data + metadata → [ Object ] → API
+FILE:    [ Shared folders/files ] → NFS / SMB
+BLOCK:   [ block ][ block ][ block ] → VM / database
+```
+
 Cloud storage offers **scalability** (can grow with demand), broad **accessibility**, **durability/redundancy** (copies help protect against loss), security controls such as encryption and authentication, and **pay-as-you-go** pricing. Actual resilience and cost depend on configuration and provider terms.
 
 ## 2. Cloud communication APIs
@@ -27,6 +33,14 @@ An **API (Application Programming Interface)** is a defined way for software to 
 - **SDK (Software Development Kit):** provider-supplied libraries/tools for languages such as Python, Java, or C#. An SDK wraps common API operations so developers need not construct every HTTP request themselves.
 
 Examples listed in the slides include AWS S3/EC2/Lambda APIs, Google Cloud Storage and Compute Engine APIs, Azure Blob Service REST API, and IBM Cloud Object Storage API. In IoT, a device can upload sensor data to cloud storage through an API; cloud services can then support analysis, monitoring, and automated responses. Example: a smart camera uploads footage to object storage.
+
+```text
+App → REST / SOAP API → Cloud service
+ ↑
+ SDK helps app make API calls
+```
+
+Reference: [AWS storage types](https://aws.amazon.com/compare/the-difference-between-block-file-object-storage/); [REST](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm); [SOAP](https://www.w3.org/TR/soap12/).
 
 ## 3. WAMP and Autobahn
 
@@ -41,7 +55,20 @@ Examples listed in the slides include AWS S3/EC2/Lambda APIs, Google Cloud Stora
 ### Two WAMP patterns — likely comparison question
 
 - **Publish–Subscribe (PubSub):** event distribution. A publisher sends an event to a **topic**; clients subscribed to that topic receive it. Example: a temperature sensor publishes readings and a dashboard displays updates.
+
+```text
+[Publisher] → [Router / Broker] → [Subscriber]
+                              └→ [Subscriber]
+```
+
 - **Remote Procedure Call (RPC):** request–response interaction. One client asks another to run a named procedure and return a result. Example: an app requests `turnOnLight()` from a smart bulb.
+
+```text
+[Caller] → [Router] → [Callee]
+[Caller] ← [Router] ← [Result]
+```
+
+Reference: [Crossbar.io WAMP concepts](https://crossbario.readthedocs.io/en/latest/Basic-Concepts.html).
 
 **Difference to remember:** PubSub distributes events to subscribers; RPC asks for a particular operation to be performed.
 
@@ -94,59 +121,6 @@ Benefits emphasized in the slides: secure device communication, scaling to large
 - Need a language-specific wrapper around API calls? Use an **SDK**.
 - Need event updates distributed to interested clients? **WAMP PubSub**.
 - Need a client to request a named action from another client? **WAMP RPC**.
-
-## Labelled diagrams for revision
-
-> These are original study diagrams based on Unit 5 and checked against the linked references. They are not copied images; Mermaid-capable Markdown viewers render them as diagrams.
-
-### A. Cloud storage types
-
-```mermaid
-flowchart TB
-    D[Data to store] --> Q{How will it be used?}
-    Q -->|Files + metadata; API access| O[OBJECT STORAGE<br/>Object = data + metadata + unique ID<br/>Example: S3<br/>Images, backups, logs]
-    Q -->|Shared folders / file paths| F[FILE STORAGE<br/>Mountable shared file system<br/>NFS / SMB<br/>Example: EFS]
-    Q -->|Disk volume for a VM / database| B[BLOCK STORAGE<br/>Data split into blocks<br/>Low-latency disk-like access<br/>Example: EBS]
-```
-
-**Exam cue:** identify the access pattern first: API object, shared file system, or attached disk blocks.
-
-### B. Cloud communication APIs
-
-```mermaid
-flowchart LR
-    APP[IoT application / device] -->|uses interface| API[Cloud API]
-    API --> R[REST style<br/>HTTP methods: GET / POST / PUT / DELETE<br/>Often JSON; resource-oriented]
-    API --> S[SOAP protocol<br/>Structured XML messages<br/>Formal messaging standards]
-    CODE[Application code] --> SDK[SDK library / helper tools]
-    SDK -->|makes API calls for the developer| API
-    API --> CLOUD[Cloud service<br/>storage / compute / analytics]
-```
-
-**Important distinction:** REST and SOAP are communication approaches for APIs; an **SDK** is a developer toolkit that helps code use an API. An SDK is not itself an API protocol.
-
-### C. WAMP architecture and communication patterns
-
-```mermaid
-flowchart LR
-    P[Publisher client<br/>e.g. temperature sensor] -->|PUBLISH topic + event| R[WAMP Router<br/>WebSocket connection<br/>routes messages]
-    R -->|EVENT to topic subscribers| SUB[Subscriber client<br/>e.g. live dashboard]
-    CALLER[Caller client<br/>e.g. phone app] -->|CALL procedure| R
-    R -->|INVOCATION| CALLEE[Callee client<br/>e.g. smart bulb]
-    CALLEE -->|RESULT / ERROR| R
-    R -->|RESULT / ERROR| CALLER
-```
-
-- **PubSub path:** publisher → router → matching subscribers. This is event distribution; the publisher does not need to call each subscriber directly.
-- **RPC path:** caller → router → callee → router → caller. This is a procedure request with a result or error returned.
-- **Architecture:** clients connect through a router; WAMP is commonly carried over WebSocket for bidirectional communication.
-
-### Further references for the diagrams
-
-- [AWS: Compare object, file, and block storage](https://aws.amazon.com/compare/the-difference-between-block-file-object-storage/)
-- [Crossbar.io: WAMP basic concepts](https://crossbario.readthedocs.io/en/latest/Basic-Concepts.html)
-- [W3C: SOAP 1.2 messaging framework](https://www.w3.org/TR/soap12/)
-- [Fielding: REST architectural style](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)
 
 ## Likely exam points to memorise
 
