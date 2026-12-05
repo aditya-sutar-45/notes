@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="220" viewBox="0 0 820 220" role="img" aria-labelledby="title desc">
+<title id="title">Cloud communication APIs</title><desc id="desc">An application calls a cloud API using REST or SOAP. An SDK helps application code make API calls.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.head{font-size:20px;font-weight:700}.body{font-size:16px}.small{font-size:14px;fill:#35445d}.box{fill:#f2f6fc;stroke:#6f8db3;stroke-width:2}.main{fill:#dcecff;stroke:#4775aa;stroke-width:2}.line{stroke:#455b77;stroke-width:3;fill:none;marker-end:url(#arrow)}</style><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8z" fill="#455b77"/></marker></defs>
+<rect width="820" height="220" rx="16" fill="#fff"/>
+<rect class="box" x="24" y="76" width="160" height="70" rx="12"/><text class="head" x="54" y="105">Application</text><text class="small" x="44" y="129">IoT device / app</text>
+<path class="line" d="M184 111H292"/><rect class="main" x="300" y="76" width="180" height="70" rx="12"/><text class="head" x="348" y="105">Cloud API</text><text class="small" x="326" y="129">REST or SOAP</text>
+<path class="line" d="M480 111H590"/><rect class="box" x="598" y="76" width="196" height="70" rx="12"/><text class="head" x="625" y="105">Cloud service</text><text class="small" x="630" y="129">storage / compute</text>
+<rect x="192" y="166" width="278" height="38" rx="10" fill="#fff4dc" stroke="#d1a144" stroke-width="2"/><text class="small" x="210" y="191">SDK helps code make API requests</text><path d="M330 166V151" stroke="#d1a144" stroke-width="2" stroke-dasharray="5 4"/>
+</svg>

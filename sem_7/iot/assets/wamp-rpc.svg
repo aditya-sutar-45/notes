@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="230" viewBox="0 0 820 230" role="img" aria-labelledby="title desc">
+<title id="title">WAMP Remote Procedure Call</title><desc id="desc">A caller sends a procedure request through a WAMP router to a callee. The result returns through the router to the caller.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.head{font-size:20px;font-weight:700}.body{font-size:15px}.node{fill:#dce8ff;stroke:#536fa3;stroke-width:2}.hub{fill:#ffd3a8;stroke:#bd7840;stroke-width:2}.line{stroke:#384c68;stroke-width:3;fill:none;marker-end:url(#arrow)}.back{stroke:#497c67;stroke-width:3;fill:none;marker-end:url(#green)}</style><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8z" fill="#384c68"/></marker><marker id="green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8z" fill="#497c67"/></marker></defs>
+<rect width="820" height="230" rx="16" fill="#fff"/><text class="head" x="28" y="36">WAMP Remote Procedure Call (RPC)</text>
+<rect class="node" x="28" y="87" width="180" height="70" rx="13"/><text class="head" x="78" y="118">Caller</text><text class="body" x="49" y="141">requests an action</text>
+<rect class="hub" x="320" y="87" width="180" height="70" rx="35"/><text class="head" x="360" y="118">Router</text><text class="body" x="348" y="141">routes request</text>
+<rect class="node" x="612" y="87" width="180" height="70" rx="13"/><text class="head" x="660" y="118">Callee</text><text class="body" x="641" y="141">runs procedure</text>
+<path class="line" d="M208 105H320"/><text class="body" x="225" y="96">CALL</text><path class="line" d="M500 105H612"/><text class="body" x="526" y="96">invoke</text>
+<path class="back" d="M612 144H500"/><text class="body" x="526" y="169">RESULT</text><path class="back" d="M320 144H208"/><text class="body" x="229" y="169">response</text>
+</svg>

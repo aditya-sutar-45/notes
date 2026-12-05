@@ -16,11 +16,7 @@
 
 **Quick memory cue:** object = flexible internet-accessed items; file = familiar shared folders; block = disk-like storage for performance.
 
-```text
-OBJECT:  data + metadata → [ Object ] → API
-FILE:    [ Shared folders/files ] → NFS / SMB
-BLOCK:   [ block ][ block ][ block ] → VM / database
-```
+![Simple comparison of object, file, and block storage](assets/storage-types.svg)
 
 Cloud storage offers **scalability** (can grow with demand), broad **accessibility**, **durability/redundancy** (copies help protect against loss), security controls such as encryption and authentication, and **pay-as-you-go** pricing. Actual resilience and cost depend on configuration and provider terms.
 
@@ -34,11 +30,7 @@ An **API (Application Programming Interface)** is a defined way for software to 
 
 Examples listed in the slides include AWS S3/EC2/Lambda APIs, Google Cloud Storage and Compute Engine APIs, Azure Blob Service REST API, and IBM Cloud Object Storage API. In IoT, a device can upload sensor data to cloud storage through an API; cloud services can then support analysis, monitoring, and automated responses. Example: a smart camera uploads footage to object storage.
 
-```text
-App → REST / SOAP API → Cloud service
- ↑
- SDK helps app make API calls
-```
+![How applications use REST or SOAP APIs, with an SDK helping make requests](assets/communication-apis.svg)
 
 Reference: [AWS storage types](https://aws.amazon.com/compare/the-difference-between-block-file-object-storage/); [REST](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm); [SOAP](https://www.w3.org/TR/soap12/).
 
@@ -56,17 +48,11 @@ Reference: [AWS storage types](https://aws.amazon.com/compare/the-difference-bet
 
 - **Publish–Subscribe (PubSub):** event distribution. A publisher sends an event to a **topic**; clients subscribed to that topic receive it. Example: a temperature sensor publishes readings and a dashboard displays updates.
 
-```text
-[Publisher] → [Router / Broker] → [Subscriber]
-                              └→ [Subscriber]
-```
+![WAMP PubSub: publisher sends an event through a router to subscribers](assets/wamp-pubsub.svg)
 
 - **Remote Procedure Call (RPC):** request–response interaction. One client asks another to run a named procedure and return a result. Example: an app requests `turnOnLight()` from a smart bulb.
 
-```text
-[Caller] → [Router] → [Callee]
-[Caller] ← [Router] ← [Result]
-```
+![WAMP RPC: caller requests a procedure through the router and receives a result](assets/wamp-rpc.svg)
 
 Reference: [Crossbar.io WAMP concepts](https://crossbario.readthedocs.io/en/latest/Basic-Concepts.html).
 

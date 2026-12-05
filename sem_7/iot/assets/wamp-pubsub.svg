@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="230" viewBox="0 0 820 230" role="img" aria-labelledby="title desc">
+<title id="title">WAMP Publish–Subscribe</title><desc id="desc">A publisher sends an event to a WAMP router, which distributes it to subscribers to that topic.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.head{font-size:20px;font-weight:700}.body{font-size:15px}.node{fill:#dce8ff;stroke:#536fa3;stroke-width:2}.hub{fill:#ffd3a8;stroke:#bd7840;stroke-width:2}.line{stroke:#384c68;stroke-width:3;fill:none;marker-end:url(#arrow)}</style><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8z" fill="#384c68"/></marker></defs>
+<rect width="820" height="230" rx="16" fill="#fff"/><text class="head" x="28" y="36">WAMP Publish–Subscribe (PubSub)</text>
+<rect class="node" x="32" y="83" width="180" height="76" rx="13"/><text class="head" x="58" y="115">Publisher</text><text class="body" x="53" y="140">sensor publishes event</text>
+<path class="line" d="M212 121H310"/><text class="body" x="224" y="105">topic + event</text>
+<rect class="hub" x="318" y="83" width="180" height="76" rx="38"/><text class="head" x="359" y="116">Router</text><text class="body" x="361" y="140">forwards event</text>
+<path class="line" d="M498 121H612V77H650"/><path class="line" d="M612 121V172H650"/>
+<rect class="node" x="658" y="47" width="140" height="58" rx="12"/><text class="head" x="680" y="82">Subscriber</text><rect class="node" x="658" y="145" width="140" height="58" rx="12"/><text class="head" x="680" y="180">Subscriber</text>
+</svg>
