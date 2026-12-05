@@ -96,7 +96,12 @@ Most case studies follow this flow:
 
 ### Q41. Explain the objectives of an IoT-based smart home system. (8 marks)
 
-An IoT smart home connects household devices so they can be monitored and controlled automatically or remotely. Its main objectives are to **automate appliances** such as lights and fans; enable **remote monitoring and control** through a phone or voice interface; **reduce energy consumption** using sensing and schedules; and improve **home safety** through sensors and real-time alerts. It also aims to improve comfort and convenience—for example, adjusting air conditioning based on room temperature or switching on lights when motion is detected at night.
+- **System purpose:** connect household devices for automatic or remote monitoring and control.
+- **Automate appliances:** control lights, fans, and other devices.
+- **Enable remote access:** monitor/control through a phone or voice interface.
+- **Reduce energy use:** apply sensing and schedules.
+- **Improve safety:** use sensors and real-time alerts.
+- **Increase comfort/convenience:** e.g., adjust AC to room temperature or switch on lights when motion is detected at night.
 
 ### Q42. Describe the smart-home components and their functions. (8 marks)
 
@@ -118,11 +123,20 @@ An IoT smart home connects household devices so they can be monitored and contro
 
 ### Q48. Explain smart-home operation from sensing to monitoring and automation. (8 marks)
 
-Sensors continuously collect data such as temperature, light, and motion. A microcontroller processes the readings and applies programmed rules. Connectivity, such as Wi-Fi, sends readings to a cloud platform for storage/processing and remote access. A mobile app or voice assistant lets the user see the home state and control appliances. If an automation rule is met, the controller operates an actuator: for example, a motion sensor can trigger a light at night, or room temperature can trigger an AC adjustment. The cycle is **sense → process → communicate → monitor/decide → actuate**.
+1. **Sense:** collect temperature, light, and motion data.
+2. **Process:** the microcontroller applies programmed rules to readings.
+3. **Communicate:** Wi-Fi sends readings to the cloud for storage/processing and remote access.
+4. **Monitor/control:** the user checks home status and controls appliances through an app or voice assistant.
+5. **Actuate:** when a rule is met, an actuator responds—for example, motion triggers a light at night or high room temperature triggers an AC adjustment.
+
+**Cycle:** sense → process → communicate → monitor/decide → actuate.
 
 ### Q55. Analyze smart-home benefits and challenges with examples. (8 marks)
 
-Smart homes can reduce energy waste by switching lights according to motion or adjusting AC to room temperature. Remote app/voice control increases convenience, and gas, fire, or door sensors can provide safety alerts. However, operation depends on a stable internet connection; a connection failure can limit remote features. Connected devices also raise security and privacy risks if data or access is compromised. Initial installation can be costly, and devices from different manufacturers may not work together. Good planning should therefore balance automation benefits against connectivity, security, cost, and compatibility needs. Examples in the unit include Google Nest, Amazon Alexa/Echo, and Samsung SmartThings.
+- **Benefits:** motion-based lighting and temperature-based AC control can reduce energy waste; remote app/voice control adds convenience; gas, fire, or door sensors can provide safety alerts.
+- **Challenges:** unstable internet can limit remote features; connected devices create security/privacy risks; installation can cost more; devices from different manufacturers may not be compatible.
+- **Evaluation:** plan for connectivity, security, cost, and compatibility while capturing automation benefits.
+- **Unit examples:** Google Nest, Amazon Alexa/Echo, Samsung SmartThings.
 
 ## Smart city — Q43, Q46, Q49, Q56
 
@@ -150,11 +164,16 @@ Smart homes can reduce energy waste by switching lights according to motion or a
 - **Smart parking:** sensors detect whether spaces are available and transmit the information to an app, helping drivers find parking.
 - **Waste management:** sensors in bins detect when bins are full and alert collection services, allowing collection routes to be optimised.
 
-The unit uses Barcelona as an example and reports reduced lighting energy use and improved waste-collection efficiency.
+- **Barcelona example:** the unit reports reduced lighting energy use and improved waste-collection efficiency.
 
 ### Q56. Evaluate how traffic, parking, lighting, and waste IoT improve city resources/services. (8 marks)
 
-Traffic sensors and connected signals can support better traffic flow and help reduce congestion. Parking sensors show available spaces, reducing time spent searching. Adaptive lighting uses movement/daylight information to avoid unnecessary energy use. Smart bins report fill levels so collection can be scheduled and routes optimised instead of relying only on fixed schedules. Together these systems can use staff, energy, road space, and collection vehicles more efficiently and provide timely information to citizens. Benefits depend on reliable infrastructure and integration; high cost, privacy/security risks, legacy-system compatibility, and government/private-sector coordination are deployment challenges.
+- **Traffic:** sensors and connected signals support flow and help reduce congestion.
+- **Parking:** sensors show available spaces, reducing search time.
+- **Lighting:** movement/daylight information helps avoid unnecessary energy use.
+- **Waste:** smart bins report fill levels so collection and routes can be optimised.
+- **Overall benefit:** use staff, energy, road space, and collection vehicles more efficiently; provide timely citizen information.
+- **Challenges:** benefits depend on reliable infrastructure/integration; deployment faces high cost, privacy/security risks, legacy compatibility, and coordination needs.
 
 ## Environmental monitoring — Q44, Q47, Q50, Q54, Q57
 
@@ -168,31 +187,69 @@ Traffic sensors and connected signals can support better traffic flow and help r
 
 ### Q47. Identify environmental parameters and give examples. (6 marks)
 
-IoT sensors can monitor **air quality** (PM2.5, PM10, CO₂, NO₂, SO₂), **water quality** (pH and turbidity), **soil moisture/condition**, **temperature**, **humidity**, and **noise level**. For example, the Delhi case measures PM2.5, PM10, CO₂, NO₂, and SO₂; water monitoring can use pH and turbidity measurements.
+- **Air:** PM2.5, PM10, CO₂, NO₂, SO₂.
+- **Water:** pH and turbidity.
+- **Other parameters:** soil moisture/condition, temperature, humidity, and noise level.
+- **Examples:** Delhi monitors PM2.5, PM10, CO₂, NO₂, and SO₂; water monitoring can measure pH and turbidity.
 
 ### Q50. Explain data collection, transmission, analysis, and alert generation. (8 marks)
 
-Sensors continuously collect readings at different locations. A microcontroller/IoT node gathers and processes them. Wi-Fi, GSM, or LoRa transmits readings to a cloud platform. Cloud applications store and analyse the data, comparing measurements with relevant environmental standards. If a reading exceeds a defined safe limit, the system generates an alert for authorities or displays it on a dashboard. Graphs, maps, and reports make trends understandable. Thus the stages are **measure → transmit → analyse/compare → alert → visualise/report**.
+1. **Collect:** sensors continuously measure readings at different locations.
+2. **Process:** a microcontroller/IoT node gathers and processes readings.
+3. **Transmit:** Wi-Fi, GSM, or LoRa sends data to a cloud platform.
+4. **Analyse:** cloud applications store data and compare it with environmental standards.
+5. **Alert:** unsafe readings trigger alerts to authorities or dashboards.
+6. **Visualise:** graphs, maps, and reports show trends.
+
+**Stages:** measure → transmit → analyse/compare → alert → visualise/report.
 
 ### Q54. Explain how pollution information reaches authorities and citizens. (6 marks)
 
-Sensors at locations measure pollutants such as PM2.5, PM10, CO₂, NO₂, and SO₂. A node and network transmit readings to a cloud/platform for analysis. In the Delhi example, information is sent for real-time analysis by the Central Pollution Control Board (CPCB). Results can be shown as dashboards, maps, graphs, or reports, while mobile apps and websites make air-quality information accessible to citizens. Alerts can notify authorities when levels exceed limits.
+1. Sensors measure pollutants such as PM2.5, PM10, CO₂, NO₂, and SO₂.
+2. A node and network send readings to a cloud/platform for analysis.
+3. **Delhi example:** data is sent for real-time analysis by the Central Pollution Control Board (CPCB).
+4. Dashboards, maps, graphs, or reports display results; mobile apps/websites provide citizen access.
+5. Alerts notify authorities when levels exceed limits.
 
 ### Q57. Analyze environmental-monitoring reliability challenges and measures. (8 marks)
 
-**Challenges:** sensor calibration and maintenance problems can make readings inaccurate; weather/environmental conditions can affect sensor performance; network outages can interrupt transmission; and high setup/operating costs can limit coverage. Large systems also face data integration and privacy concerns.
+**Challenges:**
+- Calibration/maintenance problems can make readings inaccurate.
+- Weather and environmental conditions can affect sensor performance.
+- Network outages interrupt transmission; high setup/operating costs can limit coverage.
+- Large systems also face data-integration and privacy concerns.
 
-**Measures based on the system:** calibrate sensors regularly and maintain/replace faulty units; use suitable sensors and protect/place them appropriately for local conditions; monitor device/network status and restore connectivity when readings stop arriving; use the gateway/node to check and organise readings before sending; and compare cloud data with environmental standards and trends to flag implausible results. Provide secure access to dashboards and plan integration between devices/platforms. These steps improve data quality and continuity, though they require ongoing maintenance and investment.
+**Measures based on the system:**
+- Calibrate sensors regularly; maintain or replace faulty units.
+- Choose suitable sensors and protect/place them for local conditions.
+- Monitor device/network status and restore connectivity when readings stop.
+- Use the gateway/node to check and organise readings before sending.
+- Compare cloud data with standards and trends to flag implausible results.
+- Secure dashboard access and plan integration between devices/platforms.
+
+- **Trade-off:** these steps improve data quality and continuity but require ongoing maintenance and investment.
 
 ## Smart agriculture — Q51, Q52, Q59
 
 ### Q51. Explain an IoT smart-irrigation system. (8 marks)
 
-Soil-moisture and temperature sensors collect field readings. A microcontroller (e.g., Arduino or ESP32) processes the data and sends it using GSM, Wi-Fi, or LoRaWAN to a cloud platform. The platform or controller compares soil moisture with a chosen threshold. If moisture is too low, an actuator operates a pump, sprinkler, or valve; irrigation stops when the required condition is reached. A mobile app/dashboard lets the farmer monitor the field and control irrigation remotely. The Maharashtra example uses soil-moisture/temperature sensors, GSM-enabled Arduino, pumps, and ThingSpeak.
+1. **Sense:** soil-moisture and temperature sensors collect field readings.
+2. **Process/transmit:** an Arduino/ESP32 processes the data and sends it by GSM, Wi-Fi, or LoRaWAN to the cloud.
+3. **Decide:** the platform/controller compares moisture with a threshold.
+4. **Act:** if moisture is too low, an actuator runs a pump, sprinkler, or valve; irrigation stops when the required level is reached.
+5. **Monitor:** a mobile app/dashboard lets the farmer view conditions and control irrigation remotely.
+
+**Maharashtra example:** soil-moisture/temperature sensors, GSM-enabled Arduino, pumps, and ThingSpeak.
 
 ### Q52. Explain how soil-moisture readings automate irrigation. (6 marks)
 
-A soil-moisture sensor measures water content and sends the reading to a controller. The controller compares it with a set threshold (the slides give below 30% as an example). If moisture is below the threshold, the system activates a pump or valve; when the moisture reaches the desired level, irrigation can be stopped. The reading and system status can be sent to a cloud dashboard so the farmer can monitor the process. This supplies water when needed and reduces unnecessary use.
+1. A soil-moisture sensor measures water content and sends the reading to a controller.
+2. The controller compares it with a threshold (the slides give below 30% as an example).
+3. If moisture is below the threshold, a pump or valve is activated.
+4. Irrigation stops when moisture reaches the desired level.
+5. Readings/status can be sent to a cloud dashboard for farmer monitoring.
+
+- **Benefit:** supplies water when needed and reduces unnecessary use.
 
 ### Q59. Compare agriculture and smart-city IoT by data, actions, and benefits. (6 marks)
 
@@ -202,17 +259,28 @@ A soil-moisture sensor measures water content and sends the reading to a control
 | Automated action | Start/stop pumps, sprinklers, or valves based on readings | Adjust lights/signals, optimise waste collection, share parking/pollution updates |
 | Expected benefit | Efficient water/resource use, less manual work, improved crop productivity | Better urban resource use, reduced congestion/waste, improved public services and environmental awareness |
 
-Both use sensors, connectivity, data processing, and dashboards; the monitored setting and resulting actions differ.
+- **Shared pattern:** both use sensors, connectivity, data processing, and dashboards; the monitored setting and resulting actions differ.
 
 ## Industrial productivity / predictive maintenance — Q53, Q58, Q60
 
 ### Q53. Describe sensors, gateway, analytics, and dashboards in predictive maintenance. (6 marks)
 
-Machine sensors measure conditions such as vibration, temperature, speed, and energy use. An edge device/gateway (e.g., Raspberry Pi or PLC) collects/processes readings and sends them through Ethernet, Wi-Fi, or industrial protocols to a cloud/server. Analytics detects trends or abnormal conditions that may indicate a fault. A dashboard displays machine status and alerts to technicians/managers so maintenance can be planned.
+1. **Sensors:** measure machine vibration, temperature, speed, and energy use.
+2. **Gateway:** a Raspberry Pi/PLC collects and processes readings.
+3. **Connectivity:** Ethernet, Wi-Fi, or industrial protocols send readings to a cloud/server.
+4. **Analytics:** detects trends or abnormal conditions that may indicate a fault.
+5. **Dashboard:** displays machine status and alerts so technicians/managers can plan maintenance.
 
 ### Q58. Analyze how predictive maintenance detects abnormal conditions and reduces downtime. (8 marks)
 
-Sensors continuously monitor machine vibration, motor temperature, and usage. A gateway sends these readings to a cloud/server, where analytics looks for unusual values or patterns compared with normal operation. When an abnormal condition or likely failure is detected, the system sends an alert to the maintenance team through a dashboard or app. Staff can inspect or service the machine before it breaks down, rather than waiting for failure. This can reduce unplanned downtime, repair costs, and safety risks while extending equipment life. The unit's smart-factory example reports a 25% reduction in unplanned downtime.
+1. Sensors continuously monitor machine vibration, motor temperature, and usage.
+2. A gateway sends readings to a cloud/server.
+3. Analytics identifies unusual values/patterns compared with normal operation.
+4. When abnormal conditions or likely failure are detected, an alert goes to the maintenance team via a dashboard/app.
+5. Staff inspect/service the machine before breakdown.
+6. This can reduce unplanned downtime, repair costs, and safety risks while extending equipment life.
+
+**Unit example:** the smart factory reports a 25% reduction in unplanned downtime.
 
 ### Q60. Evaluate implementation challenges for a factory productivity application and their effects. (6 marks)
 
@@ -221,7 +289,7 @@ Sensors continuously monitor machine vibration, motor temperature, and usage. A 
 - **Data overload and lack of skilled analysts:** large volumes can slow analysis or hide useful fault signals, reducing the quality of decisions.
 - **Legacy compatibility:** older machines may not connect easily to new IoT platforms, causing gaps in monitoring or extra integration work.
 
-These challenges can reduce coverage, reliability, and the speed or accuracy of productivity improvements unless planned for.
+- **Effect:** without planning, these challenges can reduce coverage, reliability, and the speed or accuracy of productivity improvements.
 
 ## Source guide
 
